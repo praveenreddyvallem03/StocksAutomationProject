@@ -1,0 +1,137 @@
+[ConsoleCapture] Started. Logging to: target/run-console.log
+
+Scenario: Extracting data from Nse of Rise In OI Rise In Price   # file:///C:/Users/prave.PRAVEENREDDY.000/eclipse-workspace/StocksAutomationProject/src/test/java/Features/Bullish.feature:2
+  ✔ Given Enter The Application Url for Rise In OI Rise In Price # stepDefinitions.BullishStocksStepDefinition.enter_the_application_url_for_rise_in_oi_rise_in_price()
+[31m********************[  RISE In OI ad RISE In PRICE (BULLISH) ]*****************[0m
+TCS Stock Futures 30-Sep-2025 - - 1,30,182 99,720 30,462 30.55 3,169.40 3,156.20 0.42 50,004 2,76,710.26 3,157.00
+ETERNAL Stock Futures 30-Sep-2025 - - 97,397 73,944 23,453 31.72 323.15 321.20 0.61 68,878 5,35,161.40 320.75
+NESTLEIND Stock Futures 30-Sep-2025 - - 39,160 25,336 13,824 54.56 1,169.80 1,159.40 0.90 21,807 1,28,418.15 1,159.20
+MARUTI Stock Futures 30-Sep-2025 - - 49,583 36,284 13,299 36.65 14,760.00 14,478.00 1.95 25,454 1,86,809.45 14,720.00
+ITC Stock Futures 30-Sep-2025 - - 45,086 32,044 13,042 40.70 405.55 402.30 0.81 21,802 1,40,656.04 403.35
+HINDUNILVR Stock Futures 30-Sep-2025 - - 44,692 31,776 12,916 40.65 2,702.10 2,643.40 2.22 22,588 1,82,102.87 2,692.70
+ASIANPAINT Stock Futures 30-Sep-2025 - - 51,322 38,986 12,336 31.64 2,511.00 2,503.80 0.29 27,986 1,75,346.28 2,493.00
+BRITANNIA Stock Futures 30-Sep-2025 - - 25,858 15,575 10,283 66.02 5,781.50 5,590.00 3.43 15,865 1,14,088.59 5,751.00
+EICHERMOT Stock Futures 30-Sep-2025 - - 22,379 14,437 7,942 55.01 6,183.00 6,018.00 2.74 13,761 1,47,905.53 6,151.00
+TCS Stock Futures 30-Sep-2025 - - 1,30,182 99,720 30,462 30.55 3,169.40 3,156.20 0.42 50,004 2,76,710.26 3,157.00
+ETERNAL Stock Futures 30-Sep-2025 - - 97,397 73,944 23,453 31.72 323.15 321.20 0.61 68,878 5,35,161.40 320.75
+NESTLEIND Stock Futures 30-Sep-2025 - - 39,160 25,336 13,824 54.56 1,169.80 1,159.40 0.90 21,807 1,28,418.15 1,159.20
+MARUTI Stock Futures 30-Sep-2025 - - 49,583 36,284 13,299 36.65 14,760.00 14,478.00 1.95 25,454 1,86,809.45 14,720.00
+ITC Stock Futures 30-Sep-2025 - - 45,086 32,044 13,042 40.70 405.55 402.30 0.81 21,802 1,40,656.04 403.35
+HINDUNILVR Stock Futures 30-Sep-2025 - - 44,692 31,776 12,916 40.65 2,702.10 2,643.40 2.22 22,588 1,82,102.87 2,692.70
+ASIANPAINT Stock Futures 30-Sep-2025 - - 51,322 38,986 12,336 31.64 2,511.00 2,503.80 0.29 27,986 1,75,346.28 2,493.00
+BRITANNIA Stock Futures 30-Sep-2025 - - 25,858 15,575 10,283 66.02 5,781.50 5,590.00 3.43 15,865 1,14,088.59 5,751.00
+EICHERMOT Stock Futures 30-Sep-2025 - - 22,379 14,437 7,942 55.01 6,183.00 6,018.00 2.74 13,761 1,47,905.53 6,151.00
+[31m********************[   RISE In OI ad RISE In PRICE (BULLISH) ]*****************[0m
+  ✔ When Click On Rise In OI Rise In Price for Stocks Data       # stepDefinitions.BullishStocksStepDefinition.click_on_rise_in_oi_rise_in_price_for_stocks_data()
+
+Scenario: Extracting data from Nse                  # file:///C:/Users/prave.PRAVEENREDDY.000/eclipse-workspace/StocksAutomationProject/src/test/java/Features/MostActiveFutureContracts.feature:2
+  ✔ Given Enter The Application Url                 # stepDefinitions.MostActiveFutureContractStepDefinition.enter_the_application_url()
+Inside When Step >>> Calling Data Method
+[31m************************[   MOST ACTIVE FUTURE CONTRACTS   ]*********************[0m
+  ✘ When Click On Most Active Futures Contract Data # stepDefinitions.MostActiveFutureContractStepDefinition.click_on_most_active_futures_contract_data()
+        org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of all elements located by By.xpath: //table[@id='MACEquityTable']//tbody//following::tr//td[text()='Stock Futures']//parent::tr (tried for 40 second(s) with 500 milliseconds interval)
+        Build info: version: '4.32.0', revision: 'd17c8aa950'
+        System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+        Driver info: org.openqa.selenium.firefox.FirefoxDriver
+        Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 142.0, moz:accessibilityChecks: false, moz:buildID: 20250811145442, moz:geckodriverVersion: 0.36.0, moz:headless: true, moz:platformVersion: 10.0, moz:processID: 47092, moz:profile: C:\Users\PRAVEP~1.000\AppDa..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+        Session ID: 39545ccb-12bf-448e-9e1c-ae2b2b21b6f1
+        	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+        	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+        	at pageObjects.MostActiveFutureContracts.dataOfMostActiveFutureContract(MostActiveFutureContracts.java:41)
+        	at stepDefinitions.MostActiveFutureContractStepDefinition.click_on_most_active_futures_contract_data(MostActiveFutureContractStepDefinition.java:24)
+        	at ✽.Click On Most Active Futures Contract Data(file:///C:/Users/prave.PRAVEENREDDY.000/eclipse-workspace/StocksAutomationProject/src/test/java/Features/MostActiveFutureContracts.feature:4)
+Retrying test runScenario for the 1 time(s).
+
+Scenario: Extracting data from Nse                  # file:///C:/Users/prave.PRAVEENREDDY.000/eclipse-workspace/StocksAutomationProject/src/test/java/Features/MostActiveFutureContracts.feature:2
+  ✔ Given Enter The Application Url                 # stepDefinitions.MostActiveFutureContractStepDefinition.enter_the_application_url()
+Inside When Step >>> Calling Data Method
+[31m************************[   MOST ACTIVE FUTURE CONTRACTS   ]*********************[0m
+Stock Futures RELIANCE 30-Sep-2025 - - 1,393.00 -1.95 70,226 4,92,997.05 2,00,595 1,383.80
+Stock Futures ETERNAL 30-Sep-2025 - - 323.15 0.61 68,878 5,35,161.40 97,397 320.75
+Stock Futures RELIANCE 28-Aug-2025 - - 1,384.30 -1.98 61,567 4,29,913.13 32,752 1,383.80
+Stock Futures HDFCBANK 30-Sep-2025 - - 976.00 -50.67 54,144 5,81,903.44 1,48,902 972.30
+Stock Futures TCS 28-Aug-2025 - - 3,153.00 0.46 52,307 2,87,874.58 27,724 3,157.00
+Stock Futures HDFCBANK 28-Aug-2025 - - 970.10 -50.68 51,827 5,53,951.85 36,528 972.30
+Stock Futures TCS 30-Sep-2025 - - 3,169.40 0.42 50,004 2,76,710.26 1,30,182 3,157.00
+Stock Futures INFY 28-Aug-2025 - - 1,528.50 -0.39 48,890 2,99,173.55 28,509 1,525.80
+Stock Futures INFY 30-Sep-2025 - - 1,537.20 -0.29 47,943 2,94,859.04 1,62,535 1,525.80
+Stock Futures SBIN 30-Sep-2025 - - 812.50 -1.23 35,694 2,18,706.95 96,733 808.40
+Stock Futures AXISBANK 30-Sep-2025 - - 1,057.50 -1.87 35,186 2,34,004.49 1,37,172 1,051.00
+Stock Futures SBIN 28-Aug-2025 - - 808.20 -1.22 34,531 2,10,498.39 39,211 808.40
+Stock Futures ICICIBANK 30-Sep-2025 - - 1,422.40 -1.26 34,445 3,43,721.49 1,15,192 1,415.00
+Stock Futures ETERNAL 28-Aug-2025 - - 321.50 0.61 33,797 2,61,559.88 10,618 320.75
+Stock Futures AXISBANK 28-Aug-2025 - - 1,052.00 -1.81 33,043 2,18,564.99 25,347 1,051.00
+Stock Futures IDEA 30-Sep-2025 - - 6.78 -8.99 32,492 1,57,688.63 63,574 6.73
+Stock Futures ICICIBANK 28-Aug-2025 - - 1,415.30 -1.20 31,931 3,16,902.40 28,745 1,415.00
+Stock Futures M&M 30-Sep-2025 - - 3,363.00 -1.55 31,898 2,16,415.81 82,806 3,340.00
+Stock Futures BAJFINANCE 30-Sep-2025 - - 879.20 -2.93 31,237 2,09,005.99 1,05,082 876.00
+Stock Futures IDEA 28-Aug-2025 - - 6.74 -8.92 30,113 1,45,066.82 15,913 6.73
+[31m************************[   MOST ACTIVE FUTURE CONTRACTS   ]*********************[0m
+  ✔ When Click On Most Active Futures Contract Data # stepDefinitions.MostActiveFutureContractStepDefinition.click_on_most_active_futures_contract_data()
+
+Scenario: Extracting Most Active Stocks Calls Data from Nse # file:///C:/Users/prave.PRAVEENREDDY.000/eclipse-workspace/StocksAutomationProject/src/test/java/Features/MostActiveStocksCalls.feature:2
+  ✔ Given Enter The Application Url for Most Active Stocks  # stepDefinitions.MostActiveStocksCallStepDefiniton.enter_the_application_url_for_most_active_stocks()
+[31m************************[  MOST ACTIVE STOCKS CALLS   ]*********************[0m
+Stock Options MARUTI 28-Aug-2025 Call 14,800.00 26.95 220.83 1,03,209 2,285.05 2,746 14,720.00
+Stock Options MARUTI 28-Aug-2025 Call 15,000.00 12.30 192.86 84,600 865.04 3,359 14,720.00
+Stock Options MARUTI 28-Aug-2025 Call 14,900.00 19.00 227.59 57,545 903.74 1,477 14,720.00
+Stock Options MARUTI 28-Aug-2025 Call 14,700.00 49.95 256.79 55,013 1,400.36 1,721 14,720.00
+Stock Options MARUTI 28-Aug-2025 Call 14,600.00 109.55 342.63 51,757 1,437.29 1,459 14,720.00
+Stock Options MARUTI 28-Aug-2025 Call 14,500.00 199.95 359.66 44,246 1,736.43 3,303 14,720.00
+Stock Options TCS 28-Aug-2025 Call 3,200.00 4.35 -34.09 35,254 314.64 5,803 3,157.00
+Stock Options BRITANNIA 28-Aug-2025 Call 5,800.00 19.85 782.22 34,669 763.15 759 5,751.00
+Stock Options HINDUNILVR 28-Aug-2025 Call 2,700.00 7.25 184.31 32,928 948.33 1,174 2,692.70
+Stock Options BRITANNIA 28-Aug-2025 Call 5,700.00 70.30 1,155.36 31,251 1,365.67 683 5,751.00
+Stock Options EICHERMOT 28-Aug-2025 Call 6,200.00 14.20 456.86 30,813 1,285.52 858 6,151.00
+Stock Options MARUTI 28-Aug-2025 Call 15,100.00 8.00 146.15 29,580 220.22 1,432 14,720.00
+Stock Options RELIANCE 28-Aug-2025 Call 1,420.00 1.60 -76.81 28,123 361.38 7,963 1,383.80
+Stock Options RELIANCE 28-Aug-2025 Call 1,400.00 3.45 -79.28 27,717 981.18 5,773 1,383.80
+Stock Options HAL 28-Aug-2025 Call 4,600.00 2.70 -76.32 27,078 150.69 7,679 4,384.00
+Stock Options BRITANNIA 28-Aug-2025 Call 5,750.00 35.35 971.21 26,645 861.97 315 5,751.00
+Stock Options TCS 28-Aug-2025 Call 3,160.00 13.05 -7.77 25,476 605.88 1,655 3,157.00
+Stock Options MARUTI 28-Aug-2025 Call 15,200.00 6.45 134.55 25,331 135.01 1,617 14,720.00
+Stock Options RELIANCE 28-Aug-2025 Call 1,410.00 2.15 -80.18 24,872 529.77 2,241 1,383.80
+Stock Options INFY 28-Aug-2025 Call 1,540.00 2.90 -69.95 24,244 508.15 2,216 1,525.80
+[31m************************[  MOST ACTIVE STOCKS CALLS   ]*********************[0m
+  ✔ When Click On Most Active Stocks Calls Data             # stepDefinitions.MostActiveStocksCallStepDefiniton.click_on_most_active_stocks_calls_data()
+
+Scenario: Extracting Most Active Stocks Put from Nse            # file:///C:/Users/prave.PRAVEENREDDY.000/eclipse-workspace/StocksAutomationProject/src/test/java/Features/MostActiveStocksPuts.feature:2
+  ✔ Given Enter The Application Url for Most Active Stocks Puts # stepDefinitions.MostActiveStocksPutsDataStepDefinition.enter_the_application_url_for_most_active_stocks_puts()
+[31m******************[  MOST ACTIVE STOCKS PUTS  ]********************[0m
+Stock Options MARUTI 28-Aug-2025 Put 14,500.00 13.50 -91.46 35,183 575.42 3,735 14,720.00
+Stock Options MARUTI 28-Aug-2025 Put 14,400.00 8.15 -91.04 28,623 394.85 2,305 14,720.00
+Stock Options RELIANCE 28-Aug-2025 Put 1,390.00 12.45 479.07 28,150 799.46 4,347 1,383.80
+Stock Options MARUTI 28-Aug-2025 Put 14,300.00 5.10 -88.62 25,926 161.91 3,627 14,720.00
+Stock Options RELIANCE 28-Aug-2025 Put 1,380.00 7.25 625.00 25,897 409.17 3,305 1,383.80
+Stock Options RELIANCE 28-Aug-2025 Put 1,400.00 18.85 309.78 23,737 1,128.69 2,937 1,383.80
+Stock Options MARUTI 28-Aug-2025 Put 14,000.00 3.00 -77.27 23,217 51.08 7,304 14,720.00
+Stock Options MARUTI 28-Aug-2025 Put 14,200.00 3.95 -85.18 19,360 73.28 4,343 14,720.00
+Stock Options INFY 28-Aug-2025 Put 1,520.00 4.50 -26.23 19,071 387.52 1,672 1,525.80
+Stock Options MARUTI 28-Aug-2025 Put 14,600.00 40.95 -83.00 16,355 450.66 1,335 14,720.00
+Stock Options BSE 28-Aug-2025 Put 2,200.00 12.00 18.23 15,630 865.12 1,475 2,219.90
+Stock Options SBIN 28-Aug-2025 Put 810.00 3.40 106.06 14,204 256.74 1,707 808.40
+Stock Options TCS 28-Aug-2025 Put 3,100.00 4.75 -45.40 12,416 138.84 2,885 3,157.00
+Stock Options MARUTI 28-Aug-2025 Put 14,700.00 75.00 -77.12 12,410 575.58 828 14,720.00
+Stock Options HAL 28-Aug-2025 Put 4,300.00 3.70 5.71 12,056 83.01 2,400 4,384.00
+Stock Options MARUTI 28-Aug-2025 Put 14,100.00 1.80 -90.22 11,641 28.58 3,611 14,720.00
+Stock Options SIEMENS 28-Aug-2025 Put 3,050.00 23.45 166.48 11,153 350.34 201 3,050.00
+Stock Options SUNPHARMA 28-Aug-2025 Put 1,600.00 10.45 808.70 11,071 253.80 597 1,601.20
+Stock Options INFY 28-Aug-2025 Put 1,500.00 1.20 -45.45 10,842 62.02 4,138 1,525.80
+Stock Options TATAMOTORS 28-Aug-2025 Put 680.00 3.50 0.00 10,788 340.90 1,335 680.55
+[31m******************[  MOST ACTIVE STOCKS PUTS  ]********************[0m
+  ✔ When Click On Most Active Stocks Puts Data                  # stepDefinitions.MostActiveStocksPutsDataStepDefinition.click_on_most_active_stocks_puts_data()
+
+Scenario: Extracting Short Covering Stocks Data from Nse      # file:///C:/Users/prave.PRAVEENREDDY.000/eclipse-workspace/StocksAutomationProject/src/test/java/Features/ShortCovering.feature:2
+  ✔ Given Enter The Application Url for Short Covering Stocks # stepDefinitions.ShortCoveringStocksStepDefinitions.enter_the_application_url_for_short_covering_stocks()
+[31m********************[  SLIDE In OI RISE In PRICE  (BULLISH) ]*****************[0m
+TCS Stock Futures 28-Aug-2025 - - 27,724 66,662 -38,938 -58.41 3,153.00 3,138.50 0.46 52,307 2,87,874.58 3,157.00
+ETERNAL Stock Futures 28-Aug-2025 - - 10,618 27,532 -16,914 -61.43 321.50 319.55 0.61 33,797 2,61,559.88 320.75
+ITC Stock Futures 28-Aug-2025 - - 19,468 34,606 -15,138 -43.74 403.10 400.15 0.74 20,207 1,29,628.71 403.35
+NESTLEIND Stock Futures 28-Aug-2025 - - 3,545 17,878 -14,333 -80.17 1,163.20 1,153.20 0.87 17,365 1,01,819.68 1,159.20
+ASIANPAINT Stock Futures 28-Aug-2025 - - 7,654 21,630 -13,976 -64.61 2,493.80 2,491.30 0.10 22,140 1,38,123.71 2,493.00
+HINDUNILVR Stock Futures 28-Aug-2025 - - 8,991 19,826 -10,835 -54.65 2,689.00 2,628.40 2.31 19,584 1,56,883.12 2,692.70
+SONACOMS Stock Futures 28-Aug-2025 - - 4,192 13,912 -9,720 -69.87 455.15 452.25 0.64 18,965 90,551.52 453.00
+BRITANNIA Stock Futures 28-Aug-2025 - - 2,656 11,614 -8,958 -77.13 5,750.00 5,556.50 3.48 13,228 94,517.20 5,751.00
+MARUTI Stock Futures 28-Aug-2025 - - 35,260 43,459 -8,199 -18.87 14,675.00 14,389.00 1.99 24,592 1,79,414.01 14,720.00
+[31m********************[  SLIDE In OI RISE In PRICE  (BULLISH) ]*****************[0m
+  ✔ When Click On Slide In Oi Rise Price Stocks Calls Data    # stepDefinitions.ShortCoveringStocksStepDefinitions.click_on_slide_in_oi_rise_price_stocks_calls_data()

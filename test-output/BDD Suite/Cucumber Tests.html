@@ -1,0 +1,308 @@
+<html>
+<head>
+<title>TestNG:  Cucumber Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Cucumber Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>5/0/5</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Aug 26 22:05:20 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>245 seconds (245019 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Extracting data from Nse of Rise In OI Rise In Price", "Validation For Bullish Stocks Rise In OI Rise In Price Data in NSE"</td>
+<td></td>
+<td>13</td>
+<td>testRunner.TestRunner@10a9d961</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Extracting Short Covering Stocks Data from Nse", "Validation For Short Covering Data Slide In Oi Rise Price From NSE"</td>
+<td></td>
+<td>11</td>
+<td>testRunner.TestRunner@10a9d961</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Extracting Most Active Stocks Calls Data from Nse", "Validation For Most Active Stocks calls Data From NSE"</td>
+<td></td>
+<td>11</td>
+<td>testRunner.TestRunner@10a9d961</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Extracting data from Nse", "Validation For Most Active Futures Contracts Data in NSE"</td>
+<td></td>
+<td>11</td>
+<td>testRunner.TestRunner@10a9d961</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Extracting Most Active Stocks Put from Nse", "Validation For Most Active Stocks Puts Data From NSE"</td>
+<td></td>
+<td>9</td>
+<td>testRunner.TestRunner@10a9d961</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Extracting Most Active Stocks Calls Data from Nse", "Validation For Most Active Stocks calls Data From NSE"</td>
+<td><div><pre>org.openqa.selenium.StaleElementReferenceException: The element with the reference 215c1cec-a3de-412a-aff1-ad6560a254cd is stale; either its node document is not the active document, or it is no longer connected to the DOM
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: &apos;4.32.0&apos;, revision: &apos;d17c8aa950&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [a4115998-9c9a-4bb1-871f-45f1b1471f91, isElementDisplayed {id=215c1cec-a3de-412a-aff1-ad6560a254cd}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 142.0, moz:accessibilityChecks: false, moz:buildID: 20250811145442, moz:geckodriverVersion: 0.36.0, moz:headless: true, moz:platformVersion: 10.0, moz:processID: 60832, moz:profile: C:\Users\PRAVEP~1.000\AppDa..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Element: [[FirefoxDriver: firefox on windows (a4115998-9c9a-4bb1-871f-45f1b1471f91)] -&gt; xpath: //table[@id=&apos;MACEquityTable&apos;]//tbody//tr//td[text()=&apos;Stock Options&apos;]//parent::tr | //table[@id=&apos;MACEquityTable&apos;]//tbody//tr//td[text()=&apos;Stock Futures&apos;]//parent::tr]
+Session ID: a4115998-9c9a-4bb1-871f-45f1b1471f91
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.isDisplayed(RemoteWebElement.java:282)
+	at org.openqa.selenium.support.ui.ExpectedConditions$8.apply(ExpectedConditions.java:223)
+	at org.openqa.selenium.support.ui.ExpectedConditions$8.apply(ExpectedConditions.java:218)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+	at pageObjects.MostActiveStocksCalls.extarctStocksCallsData(MostActiveStocksCalls.java:49)
+	at stepDefinitions.MostActiveStocksCallStepDefiniton.click_on_most_active_stocks_calls_data(MostActiveStocksCallStepDefiniton.java:17)
+	at ✽.Click On Most Active Stocks Calls Data(file:///C:/Users/prave.PRAVEENREDDY.000/eclipse-workspace/StocksAutomationProject/src/test/java/Features/MostActiveStocksCalls.feature:4)
+... Removed 3 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1025566069", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1025566069'><pre>org.openqa.selenium.StaleElementReferenceException: The element with the reference 215c1cec-a3de-412a-aff1-ad6560a254cd is stale; either its node document is not the active document, or it is no longer connected to the DOM
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: &apos;4.32.0&apos;, revision: &apos;d17c8aa950&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [a4115998-9c9a-4bb1-871f-45f1b1471f91, isElementDisplayed {id=215c1cec-a3de-412a-aff1-ad6560a254cd}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 142.0, moz:accessibilityChecks: false, moz:buildID: 20250811145442, moz:geckodriverVersion: 0.36.0, moz:headless: true, moz:platformVersion: 10.0, moz:processID: 60832, moz:profile: C:\Users\PRAVEP~1.000\AppDa..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Element: [[FirefoxDriver: firefox on windows (a4115998-9c9a-4bb1-871f-45f1b1471f91)] -&gt; xpath: //table[@id=&apos;MACEquityTable&apos;]//tbody//tr//td[text()=&apos;Stock Options&apos;]//parent::tr | //table[@id=&apos;MACEquityTable&apos;]//tbody//tr//td[text()=&apos;Stock Futures&apos;]//parent::tr]
+Session ID: a4115998-9c9a-4bb1-871f-45f1b1471f91
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.isDisplayed(RemoteWebElement.java:282)
+	at org.openqa.selenium.support.ui.ExpectedConditions$8.apply(ExpectedConditions.java:223)
+	at org.openqa.selenium.support.ui.ExpectedConditions$8.apply(ExpectedConditions.java:218)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+	at pageObjects.MostActiveStocksCalls.extarctStocksCallsData(MostActiveStocksCalls.java:49)
+	at stepDefinitions.MostActiveStocksCallStepDefiniton.click_on_most_active_stocks_calls_data(MostActiveStocksCallStepDefiniton.java:17)
+	at ✽.Click On Most Active Stocks Calls Data(file:///C:/Users/prave.PRAVEENREDDY.000/eclipse-workspace/StocksAutomationProject/src/test/java/Features/MostActiveStocksCalls.feature:4)
+</pre></div></td>
+<td>10</td>
+<td>testRunner.TestRunner@10a9d961</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Extracting data from Nse", "Validation For Most Active Futures Contracts Data in NSE"</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of all elements located by By.xpath: //table[@id=&apos;MACEquityTable&apos;]//tbody//following::tr//td[text()=&apos;Stock Futures&apos;]//parent::tr (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.32.0&apos;, revision: &apos;d17c8aa950&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 142.0, moz:accessibilityChecks: false, moz:buildID: 20250811145442, moz:geckodriverVersion: 0.36.0, moz:headless: true, moz:platformVersion: 10.0, moz:processID: 45468, moz:profile: C:\Users\PRAVEP~1.000\AppDa..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: 312ee8b7-319a-4c4d-8539-d8144af4c502
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at pageObjects.MostActiveFutureContracts.dataOfMostActiveFutureContract(MostActiveFutureContracts.java:41)
+	at stepDefinitions.MostActiveFutureContractStepDefinition.click_on_most_active_futures_contract_data(MostActiveFutureContractStepDefinition.java:24)
+	at ✽.Click On Most Active Futures Contract Data(file:///C:/Users/prave.PRAVEENREDDY.000/eclipse-workspace/StocksAutomationProject/src/test/java/Features/MostActiveFutureContracts.feature:4)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1259283097", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1259283097'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of all elements located by By.xpath: //table[@id=&apos;MACEquityTable&apos;]//tbody//following::tr//td[text()=&apos;Stock Futures&apos;]//parent::tr (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.32.0&apos;, revision: &apos;d17c8aa950&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 142.0, moz:accessibilityChecks: false, moz:buildID: 20250811145442, moz:geckodriverVersion: 0.36.0, moz:headless: true, moz:platformVersion: 10.0, moz:processID: 45468, moz:profile: C:\Users\PRAVEP~1.000\AppDa..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: 312ee8b7-319a-4c4d-8539-d8144af4c502
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at pageObjects.MostActiveFutureContracts.dataOfMostActiveFutureContract(MostActiveFutureContracts.java:41)
+	at stepDefinitions.MostActiveFutureContractStepDefinition.click_on_most_active_futures_contract_data(MostActiveFutureContractStepDefinition.java:24)
+	at ✽.Click On Most Active Futures Contract Data(file:///C:/Users/prave.PRAVEENREDDY.000/eclipse-workspace/StocksAutomationProject/src/test/java/Features/MostActiveFutureContracts.feature:4)
+</pre></div></td>
+<td>52</td>
+<td>testRunner.TestRunner@10a9d961</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Extracting Most Active Stocks Put from Nse", "Validation For Most Active Stocks Puts Data From NSE"</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of all elements located by By.xpath: //table[@id=&apos;MACEquityTable&apos;]//tbody//tr//td[text()=&apos;Stock Options&apos;]//parent::tr | //table[@id=&apos;MACEquityTable&apos;]//tbody//tr//td[text()=&apos;Stock Futures&apos;]//parent::tr (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.32.0&apos;, revision: &apos;d17c8aa950&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 142.0, moz:accessibilityChecks: false, moz:buildID: 20250811145442, moz:geckodriverVersion: 0.36.0, moz:headless: true, moz:platformVersion: 10.0, moz:processID: 61844, moz:profile: C:\Users\PRAVEP~1.000\AppDa..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: 8dd4018c-c11b-459c-b331-cc8f637b32d4
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at pageObjects.MostActiveStocksPuts.mostActiveStocksPutData(MostActiveStocksPuts.java:48)
+	at stepDefinitions.MostActiveStocksPutsDataStepDefinition.click_on_most_active_stocks_puts_data(MostActiveStocksPutsDataStepDefinition.java:18)
+	at ✽.Click On Most Active Stocks Puts Data(file:///C:/Users/prave.PRAVEENREDDY.000/eclipse-workspace/StocksAutomationProject/src/test/java/Features/MostActiveStocksPuts.feature:4)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1557752641", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1557752641'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of all elements located by By.xpath: //table[@id=&apos;MACEquityTable&apos;]//tbody//tr//td[text()=&apos;Stock Options&apos;]//parent::tr | //table[@id=&apos;MACEquityTable&apos;]//tbody//tr//td[text()=&apos;Stock Futures&apos;]//parent::tr (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.32.0&apos;, revision: &apos;d17c8aa950&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 142.0, moz:accessibilityChecks: false, moz:buildID: 20250811145442, moz:geckodriverVersion: 0.36.0, moz:headless: true, moz:platformVersion: 10.0, moz:processID: 61844, moz:profile: C:\Users\PRAVEP~1.000\AppDa..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: 8dd4018c-c11b-459c-b331-cc8f637b32d4
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at pageObjects.MostActiveStocksPuts.mostActiveStocksPutData(MostActiveStocksPuts.java:48)
+	at stepDefinitions.MostActiveStocksPutsDataStepDefinition.click_on_most_active_stocks_puts_data(MostActiveStocksPutsDataStepDefinition.java:18)
+	at ✽.Click On Most Active Stocks Puts Data(file:///C:/Users/prave.PRAVEENREDDY.000/eclipse-workspace/StocksAutomationProject/src/test/java/Features/MostActiveStocksPuts.feature:4)
+</pre></div></td>
+<td>51</td>
+<td>testRunner.TestRunner@10a9d961</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Extracting Most Active Stocks Calls Data from Nse", "Validation For Most Active Stocks calls Data From NSE"</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of all elements located by By.xpath: //table[@id=&apos;MACEquityTable&apos;]//tbody//tr//td[text()=&apos;Stock Options&apos;]//parent::tr | //table[@id=&apos;MACEquityTable&apos;]//tbody//tr//td[text()=&apos;Stock Futures&apos;]//parent::tr (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.32.0&apos;, revision: &apos;d17c8aa950&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 142.0, moz:accessibilityChecks: false, moz:buildID: 20250811145442, moz:geckodriverVersion: 0.36.0, moz:headless: true, moz:platformVersion: 10.0, moz:processID: 42304, moz:profile: C:\Users\PRAVEP~1.000\AppDa..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: 59e57740-103e-44d8-954d-3a688f372260
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at pageObjects.MostActiveStocksCalls.extarctStocksCallsData(MostActiveStocksCalls.java:49)
+	at stepDefinitions.MostActiveStocksCallStepDefiniton.click_on_most_active_stocks_calls_data(MostActiveStocksCallStepDefiniton.java:17)
+	at ✽.Click On Most Active Stocks Calls Data(file:///C:/Users/prave.PRAVEENREDDY.000/eclipse-workspace/StocksAutomationProject/src/test/java/Features/MostActiveStocksCalls.feature:4)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1102135101", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1102135101'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of all elements located by By.xpath: //table[@id=&apos;MACEquityTable&apos;]//tbody//tr//td[text()=&apos;Stock Options&apos;]//parent::tr | //table[@id=&apos;MACEquityTable&apos;]//tbody//tr//td[text()=&apos;Stock Futures&apos;]//parent::tr (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.32.0&apos;, revision: &apos;d17c8aa950&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 142.0, moz:accessibilityChecks: false, moz:buildID: 20250811145442, moz:geckodriverVersion: 0.36.0, moz:headless: true, moz:platformVersion: 10.0, moz:processID: 42304, moz:profile: C:\Users\PRAVEP~1.000\AppDa..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: 59e57740-103e-44d8-954d-3a688f372260
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at pageObjects.MostActiveStocksCalls.extarctStocksCallsData(MostActiveStocksCalls.java:49)
+	at stepDefinitions.MostActiveStocksCallStepDefiniton.click_on_most_active_stocks_calls_data(MostActiveStocksCallStepDefiniton.java:17)
+	at ✽.Click On Most Active Stocks Calls Data(file:///C:/Users/prave.PRAVEENREDDY.000/eclipse-workspace/StocksAutomationProject/src/test/java/Features/MostActiveStocksCalls.feature:4)
+</pre></div></td>
+<td>51</td>
+<td>testRunner.TestRunner@10a9d961</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Extracting data from Nse of Rise In OI Rise In Price", "Validation For Bullish Stocks Rise In OI Rise In Price Data in NSE"</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: Unable to locate element: //option[@value=&apos;Rise-in-OI-Rise&apos;]
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.32.0&apos;, revision: &apos;d17c8aa950&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [9a95d6c6-845e-4c56-aabd-28242030134b, findElement {value=//option[@value=&apos;Rise-in-OI-Rise&apos;], using=xpath}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 142.0, moz:accessibilityChecks: false, moz:buildID: 20250811145442, moz:geckodriverVersion: 0.36.0, moz:headless: true, moz:platformVersion: 10.0, moz:processID: 19716, moz:profile: C:\Users\PRAVEP~1.000\AppDa..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: 9a95d6c6-845e-4c56-aabd-28242030134b
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+	at pageObjects.RiseInOIandRiseInPrice__LongBuildUp_Bullish.riseInOiandRiseInPrice(RiseInOIandRiseInPrice__LongBuildUp_Bullish.java:42)
+	at stepDefinitions.BullishStocksStepDefinition.click_on_rise_in_oi_rise_in_price_for_stocks_data(BullishStocksStepDefinition.java:19)
+	at ✽.Click On Rise In OI Rise In Price for Stocks Data(file:///C:/Users/prave.PRAVEENREDDY.000/eclipse-workspace/StocksAutomationProject/src/test/java/Features/Bullish.feature:4)
+... Removed 3 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace167550865", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace167550865'><pre>org.openqa.selenium.NoSuchElementException: Unable to locate element: //option[@value=&apos;Rise-in-OI-Rise&apos;]
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.32.0&apos;, revision: &apos;d17c8aa950&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [9a95d6c6-845e-4c56-aabd-28242030134b, findElement {value=//option[@value=&apos;Rise-in-OI-Rise&apos;], using=xpath}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 142.0, moz:accessibilityChecks: false, moz:buildID: 20250811145442, moz:geckodriverVersion: 0.36.0, moz:headless: true, moz:platformVersion: 10.0, moz:processID: 19716, moz:profile: C:\Users\PRAVEP~1.000\AppDa..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: 9a95d6c6-845e-4c56-aabd-28242030134b
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+	at pageObjects.RiseInOIandRiseInPrice__LongBuildUp_Bullish.riseInOiandRiseInPrice(RiseInOIandRiseInPrice__LongBuildUp_Bullish.java:42)
+	at stepDefinitions.BullishStocksStepDefinition.click_on_rise_in_oi_rise_in_price_for_stocks_data(BullishStocksStepDefinition.java:19)
+	at ✽.Click On Rise In OI Rise In Price for Stocks Data(file:///C:/Users/prave.PRAVEENREDDY.000/eclipse-workspace/StocksAutomationProject/src/test/java/Features/Bullish.feature:4)
+</pre></div></td>
+<td>19</td>
+<td>testRunner.TestRunner@10a9d961</td></tr>
+</table><p>
+</body>
+</html>
