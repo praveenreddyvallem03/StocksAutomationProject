@@ -1,0 +1,41 @@
+name: Trading Stocks Automation (Windows)
+
+on:
+  schedule:
+    # Start at 9:14 AM IST (03:44 UTC), Monday–Friday
+    - cron: "44 3 * * 1-5"
+  workflow_dispatch:  # allows manual run from Actions tab
+
+jobs:
+  run-bot:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v3
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      - name: Run Maven Project Until 11:30 AM IST
+        shell: pwsh
+        run: |
+          # Target end time = today 11:30 AM IST
+          $tz = [System.TimeZoneInfo]::FindSystemTimeZoneById("India Standard Time")
+          $nowIST = [System.TimeZoneInfo]::ConvertTimeFromUtc((Get-Date).ToUniversalTime(), $tz)
+          $endIST = Get-Date -Date ($nowIST.ToString("yyyy-MM-dd 11:30:00"))
+          $endUTC = [System.TimeZoneInfo]::ConvertTimeToUtc($endIST, $tz)
+
+          Write-Output "Starting loop at $nowIST IST, will stop at $endIST IST"
+
+          while ((Get-Date).ToUniversalTime() -lt $endUTC) {
+            Write-Output "Running Maven task at $(Get-Date)"
+            # mvn clean test -DsuiteXmlFile=./testng.xml
+            mvn -DsuiteXmlFile=./testng.xml clean test
+
+            Write-Output "Task finished at $(Get-Date). Restarting in 60 seconds..."
+            Start-Sleep -Seconds 60
+          }
